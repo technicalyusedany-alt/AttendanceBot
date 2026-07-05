@@ -1,0 +1,24 @@
+{
+  "name": "telegram-attendance-bot",
+  "version": "1.0.0",
+  "description": "पूरा Telegram Attendance Management System",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "nodemon bot.js"
+  },
+  "dependencies": {
+    "@google/genai": "^2.10.0",
+    "axios": "^1.18.1",
+    "dotenv": "^16.0.3",
+    "exceljs": "^4.3.0",
+    "fs-extra": "^11.1.0",
+    "moment-timezone": "^0.5.43",
+    "node-cron": "^3.0.2",
+    "telegraf": "^4.12.2",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.20"
+  }
+}

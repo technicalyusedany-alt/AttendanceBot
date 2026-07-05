@@ -1,0 +1,28 @@
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Node Modules
+node_modules/
+
+# Logs
+logs/
+*.log
+
+# Backups
+backups/
+
+# Photos
+photos/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Package Lock
+package-lock.json
